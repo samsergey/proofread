@@ -1,0 +1,5 @@
+  finish_reason: stop
+  prompt_ms: 26792.625
+  predicted_ms: 24362.399
+  completion_tokens: 162
+  model: unsloth/Qwen3.5-35B-A3B-GGUF:UD-Q4_K_XL

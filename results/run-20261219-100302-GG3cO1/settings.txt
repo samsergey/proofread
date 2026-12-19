@@ -1,0 +1,5 @@
+Дата: 2026-12-19T10:03:02+12:00
+API_URL: http://127.0.0.1:8080/v1/chat/completions
+temperature: 0
+max_tokens: 800
+timeout_seconds: 600

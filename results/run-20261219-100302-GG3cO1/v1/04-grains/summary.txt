@@ -1,0 +1,5 @@
+  finish_reason: length
+  prompt_ms: 10203.973
+  predicted_ms: 110022.599
+  completion_tokens: 800
+  model: unsloth/Qwen3.5-35B-A3B-GGUF:UD-Q4_K_XL
