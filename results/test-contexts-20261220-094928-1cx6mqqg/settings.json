@@ -1,0 +1,14 @@
+{
+  "api_url": "http://127.0.0.1:8080/v1/chat/completions",
+  "temperature": 0.0,
+  "max_tokens": 800,
+  "timeout_seconds": 600,
+  "contexts": [
+    "/home/sergey/proofread/contexts/v3.txt",
+    "/home/sergey/proofread/contexts/v4.txt"
+  ],
+  "tests": [
+    "/home/sergey/proofread/tests/toh-01-clean.json",
+    "/home/sergey/proofread/tests/toh-01-error-1.json"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "contexts": {
+    "01-v1.txt": {
+      "assessed": 1,
+      "expected": 1,
+      "found": 1,
+      "false_remarks": 0,
+      "clean_assessed": 0,
+      "clean_with_false_remarks": 0,
+      "skipped_or_failed": 0
+    },
+    "02-v2.txt": {
+      "assessed": 1,
+      "expected": 1,
+      "found": 1,
+      "false_remarks": 2,
+      "clean_assessed": 0,
+      "clean_with_false_remarks": 0,
+      "skipped_or_failed": 0
+    }
+  },
+  "assessed_records": [
+    {
+      "context": "/home/sergey/proofread/contexts/v1.txt",
+      "test_id": "toh-01-error-01",
+      "status": "assessed",
+      "expected_count": 1,
+      "found": 1,
+      "false_remarks": 0,
+      "note": "",
+      "finish_reason": "stop",
+      "elapsed_seconds": 41.15,
+      "model": "Qwen3.5-35B-A3B-UD-Q4_K_XL.gguf"
+    },
+    {
+      "context": "/home/sergey/proofread/contexts/v2.txt",
+      "test_id": "toh-01-error-01",
+      "status": "assessed",
+      "expected_count": 1,
+      "found": 1,
+      "false_remarks": 2,
+      "note": "",
+      "finish_reason": "stop",
+      "elapsed_seconds": 90.99,
+      "model": "Qwen3.5-35B-A3B-UD-Q4_K_XL.gguf"
+    }
+  ]
+}

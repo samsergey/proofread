@@ -1,0 +1,10 @@
+{
+  "status": "assessed",
+  "expected_count": 0,
+  "found": 0,
+  "false_remarks": 2,
+  "note": "",
+  "finish_reason": "stop",
+  "elapsed_seconds": 105.29,
+  "model": "Qwen3.5-35B-A3B-UD-Q4_K_XL.gguf"
+}
